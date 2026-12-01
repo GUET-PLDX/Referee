@@ -101,15 +101,15 @@ class Referee {
    *
    */
   enum class CMDID : uint16_t {
-    REF_STDNT_CMD_ID_UI_DEL = 0x0100,     /*选手端删除图层*/
-    REF_STDNT_CMD_ID_UI_DRAW1 = 0x0101,   /*选手端绘制一个图形*/
-    REF_STDNT_CMD_ID_UI_DRAW2 = 0x0102,   /*选手端绘制两个图形*/
-    REF_STDNT_CMD_ID_UI_DRAW5 = 0x0103,   /*选手端绘制五个图形*/
-    REF_STDNT_CMD_ID_UI_DRAW7 = 0x0104,   /*选手端绘制七个图形*/
-    REF_STDNT_CMD_ID_UI_STR = 0x0110,     /*选手端绘制字符图形*/
-    REF_STDNT_CMD_ID_CUSTOM = 0x0200,     /*0x0200~0x02FF机器人之间通信*/
-    REF_STDNT_CMD_ID_SENTRY_CMD = 0X0120, /*哨兵自主决策指令*/
-    REF_STDNT_CMD_ID_RADAR_CMD = 0X0121,  /*雷达自主决策指令*/
+    REF_STDNT_CMD_ID_UI_DEL = 0x0100,         /*选手端删除图层*/
+    REF_STDNT_CMD_ID_UI_DRAW1 = 0x0101,       /*选手端绘制一个图形*/
+    REF_STDNT_CMD_ID_UI_DRAW2 = 0x0102,       /*选手端绘制两个图形*/
+    REF_STDNT_CMD_ID_UI_DRAW5 = 0x0103,       /*选手端绘制五个图形*/
+    REF_STDNT_CMD_ID_UI_DRAW7 = 0x0104,       /*选手端绘制七个图形*/
+    REF_STDNT_CMD_ID_UI_STR = 0x0110,         /*选手端绘制字符图形*/
+    REF_STDNT_CMD_ID_CUSTOM = 0x0200,         /*0x0200~0x02FF机器人之间通信*/
+    REF_STDNT_CMD_ID_SENTRY_CMD = 0X0120,     /*哨兵自主决策指令*/
+    REF_STDNT_CMD_ID_RADAR_CMD = 0X0121,      /*雷达自主决策指令*/
     REF_STDNT_CMD_ID_SEND_RADAR_DATA = 0X0279 /*发送给雷达位置数据*/
   };
 
@@ -127,33 +127,33 @@ class Referee {
    *
    */
   enum class CommandID : uint16_t {
-    REF_CMD_ID_GAME_STATUS = 0x0001, /* 比赛状态数据，固定以 1Hz 频率发送 */
-    REF_CMD_ID_GAME_RESULT = 0x0002, /* 比赛结果数据，比赛结束触发发送 */
+    REF_CMD_ID_GAME_STATUS = 0x0001,   /* 比赛状态数据，固定以 1Hz 频率发送 */
+    REF_CMD_ID_GAME_RESULT = 0x0002,   /* 比赛结果数据，比赛结束触发发送 */
     REF_CMD_ID_GAME_ROBOT_HP = 0x0003, /* 机器人血量数据，固定以 3Hz 频率发送 */
-    REF_CMD_ID_FIELD_EVENTS = 0x0101, /* 场地事件数据，固定以 1Hz 频率发送 */
-    REF_CMD_ID_WARNING = 0x0104, /* 裁判警告数据，1Hz，触发时发送 */
-    REF_CMD_ID_DART_COUNTDOWN = 0x0105, /* 飞镖发射相关数据，固定1Hz发送 */
-    REF_CMD_ID_ROBOT_STATUS = 0x0201, /* 机器人性能体系数据，10Hz */
-    REF_CMD_ID_POWER_HEAT_DATA = 0x0202, /* 实时底盘缓冲能量和射击热量, 10Hz */
-    REF_CMD_ID_ROBOT_POS = 0x0203, /* 机器人位置数据, 1Hz */
-    REF_CMD_ID_ROBOT_BUFF = 0x0204, /* 机器人增益和底盘能量数据, 3Hz */
-    REF_CMD_ID_DRONE_ENERGY = 0x0205, /* 老💡的宝贝，不知道是啥 */
-    REF_CMD_ID_ROBOT_DMG = 0x0206, /* 伤害状态数据，伤害发生后发送 */
-    REF_CMD_ID_LAUNCHER_DATA = 0x0207, /* 实时射击数据，弹丸发射后发送 */
+    REF_CMD_ID_FIELD_EVENTS = 0x0101,  /* 场地事件数据，固定以 1Hz 频率发送 */
+    REF_CMD_ID_WARNING = 0x0104,       /* 裁判警告数据，1Hz，触发时发送 */
+    REF_CMD_ID_DART_COUNTDOWN = 0x0105,   /* 飞镖发射相关数据，固定1Hz发送 */
+    REF_CMD_ID_ROBOT_STATUS = 0x0201,     /* 机器人性能体系数据，10Hz */
+    REF_CMD_ID_POWER_HEAT_DATA = 0x0202,  /* 实时底盘缓冲能量和射击热量, 10Hz */
+    REF_CMD_ID_ROBOT_POS = 0x0203,        /* 机器人位置数据, 1Hz */
+    REF_CMD_ID_ROBOT_BUFF = 0x0204,       /* 机器人增益和底盘能量数据, 3Hz */
+    REF_CMD_ID_DRONE_ENERGY = 0x0205,     /* 老💡的宝贝，不知道是啥 */
+    REF_CMD_ID_ROBOT_DMG = 0x0206,        /* 伤害状态数据，伤害发生后发送 */
+    REF_CMD_ID_LAUNCHER_DATA = 0x0207,    /* 实时射击数据，弹丸发射后发送 */
     REF_CMD_ID_BULLET_REMAINING = 0x0208, /* 允许发弹量, 10Hz */
     REF_CMD_ID_RFID = 0x0209,             /* 机器人RFID模块状态, 3Hz */
     REF_CMD_ID_DART_CLIENT = 0x020A,      /* 飞镖选手端指令数据, 3Hz */
     REF_CMD_ID_ROBOT_POS_TO_SENTRY = 0X020B, /* 地面机器人位置数据, 1Hz */
     REF_CMD_ID_RADAR_MARK = 0X020C,          /* 雷达标记进度数据, 1Hz */
-    REF_CMD_ID_SENTRY_DECISION = 0x020D, /* 哨兵自主决策相关信息同步, 1Hz */
-    REF_CMD_ID_RADAR_DECISION = 0x020E, /* 雷达自主决策相关信息同步, 1Hz */
-    REF_CMD_ID_INTER_STUDENT = 0x0301, /* 机器人交互数据, 30Hz */
+    REF_CMD_ID_SENTRY_DECISION = 0x020D,     /* 哨兵自主决策相关信息同步, 1Hz */
+    REF_CMD_ID_RADAR_DECISION = 0x020E,      /* 雷达自主决策相关信息同步, 1Hz */
+    REF_CMD_ID_INTER_STUDENT = 0x0301,       /* 机器人交互数据, 30Hz */
     REF_CMD_ID_INTER_STUDENT_CUSTOM = 0x0302, /*自定义控制器和机器人,30Hz,图传*/
-    REF_CMD_ID_CLIENT_MAP = 0x0303, /* 选手端小地图交互数据, 选手触发发送 */
+    REF_CMD_ID_CLIENT_MAP = 0x0303,     /* 选手端小地图交互数据, 选手触发发送 */
     REF_CMD_ID_KEYBOARD_MOUSE = 0x0304, /* 键鼠遥控数据， 30Hz, 图传链路 */
     REF_CMD_ID_MAP_ROBOT_DATA = 0x0305, /* 小地图接收雷达数据, 5HzMax */
     REF_CMD_ID_CUSTOM_KEYBOARD_MOUSE = 0X0306, /* 自定义控制器交互, 30Hz */
-    REF_CMD_ID_SENTRY_POS_DATA = 0x0307, /* 小地图接收路径数据, 1Hz */
+    REF_CMD_ID_SENTRY_POS_DATA = 0x0307,       /* 小地图接收路径数据, 1Hz */
     REF_CMD_ID_ROBOT_POS_DATA = 0x0308, /* 选手端小地图接受机器人消息, 3Hz */
 
     REF_CMD_ID_CUSTOM_RECV_DATA = 0x0309, /* 自定义控制器收包,10Hz,图传链路 */
@@ -163,11 +163,11 @@ class Referee {
     REF_CMD_ID_GET_VIDEO_TRANS_CH = 0x0F02, /* 查询当前出图信道,应答,图传链路 */
 
     REF_CMD_ID_RADAR_ENEMY_POS = 0x0A01, /*对方机器人的位置坐标,10Hz,雷达链路*/
-    REF_CMD_ID_RADAR_ENEMY_HP = 0x0A02, /*对方机器人的血量信息,10Hz,雷达链路*/
+    REF_CMD_ID_RADAR_ENEMY_HP = 0x0A02,  /*对方机器人的血量信息,10Hz,雷达链路*/
     REF_CMD_ID_RADAR_ENEMY_BULLET = 0x0A03, /* 对方剩余发弹量,10Hz,雷达链路 */
-    REF_CMD_ID_RADAR_ENEMY_INFO = 0x0A04, /*对方宏观状态信息,10Hz,雷达链路*/
-    REF_CMD_ID_RADAR_ENEMY_BUFF = 0x0A05, /*对方增益效果,10Hz,雷达链路*/
-    REF_CMD_ID_RADAR_ENEMY_KEY = 0x0A06, /*对方干扰波密钥,10Hz,雷达链路*/
+    REF_CMD_ID_RADAR_ENEMY_INFO = 0x0A04,   /*对方宏观状态信息,10Hz,雷达链路*/
+    REF_CMD_ID_RADAR_ENEMY_BUFF = 0x0A05,   /*对方增益效果,10Hz,雷达链路*/
+    REF_CMD_ID_RADAR_ENEMY_KEY = 0x0A06,    /*对方干扰波密钥,10Hz,雷达链路*/
 
   };
 
@@ -416,7 +416,7 @@ class Referee {
   struct [[gnu::packed]] Warning {
     uint8_t level;    /* 己方最后一次受到判罚的等级 */
     uint8_t robot_id; /*己方最后一次受到判罚的违规机器人ID*/
-    uint8_t count; /*己方最后一次受到判罚的违规机器人对应判罚等级的违规次数*/
+    uint8_t count;    /*己方最后一次受到判罚的违规机器人对应判罚等级的违规次数*/
   };
 
   /**
@@ -427,9 +427,9 @@ class Referee {
     uint8_t countdown; /*己方飞镖发射剩余时间，单位：秒*/
 
     uint16_t dart_last_target : 3; /*bit0-2最近一次己方飞镖击中的目标*/
-    uint16_t attack_count : 3; /*bit3-5对方最近被击中的目标累计被击中次数*/
-    uint16_t dart_target : 2; /*bit6-7飞镖此时选定的击打目标*/
-    uint16_t res : 8;         /* bit8-15保留位 */
+    uint16_t attack_count : 3;     /*bit3-5对方最近被击中的目标累计被击中次数*/
+    uint16_t dart_target : 2;      /*bit6-7飞镖此时选定的击打目标*/
+    uint16_t res : 8;              /* bit8-15保留位 */
   };
 
   /**
@@ -437,16 +437,16 @@ class Referee {
    *
    */
   struct [[gnu::packed]] RobotStatus {
-    uint8_t robot_id;               /* 本机器人 ID */
-    uint8_t robot_level;            /* 机器人等级 */
-    uint16_t remain_hp;             /* 机器人当前血量 */
-    uint16_t max_hp;                /* 机器人血量上限 */
-    uint16_t shooter_cooling_value; /* 机器人射击热量每秒冷却值 */
-    uint16_t shooter_heat_limit;    /* 机器人射击热量上限 */
-    uint16_t chassis_power_limit;   /* 机器人底盘功率上限 */
-    float bullet_speed_limit;       /* 机器人射击初速度上限 */
-    uint8_t power_gimbal_output : 1; /* gimbal输出，0为无输出，1为24V输出 */
-    uint8_t power_chassis_output : 1; /* chassis输出，0为无输出，1为24V输出*/
+    uint8_t robot_id;                  /* 本机器人 ID */
+    uint8_t robot_level;               /* 机器人等级 */
+    uint16_t remain_hp;                /* 机器人当前血量 */
+    uint16_t max_hp;                   /* 机器人血量上限 */
+    uint16_t shooter_cooling_value;    /* 机器人射击热量每秒冷却值 */
+    uint16_t shooter_heat_limit;       /* 机器人射击热量上限 */
+    uint16_t chassis_power_limit;      /* 机器人底盘功率上限 */
+    float bullet_speed_limit;          /* 机器人射击初速度上限 */
+    uint8_t power_gimbal_output : 1;   /* gimbal输出，0为无输出，1为24V输出 */
+    uint8_t power_chassis_output : 1;  /* chassis输出，0为无输出，1为24V输出*/
     uint8_t power_launcher_output : 1; /* shooter输出，0为无输出，1为24V 输出 */
   };
 
@@ -478,9 +478,9 @@ class Referee {
    *
    */
   struct [[gnu::packed]] RobotBuff {
-    uint8_t healing_buff; /*机器人回血增益,百分比*/
-    uint16_t cooling_acc; /*机器人射击热量冷却增益 单位是s^{-1}*/
-    uint8_t defense_buff; /*机器人防御增益 百分比*/
+    uint8_t healing_buff;       /*机器人回血增益,百分比*/
+    uint16_t cooling_acc;       /*机器人射击热量冷却增益 单位是s^{-1}*/
+    uint8_t defense_buff;       /*机器人防御增益 百分比*/
     uint8_t vulnerability_buff; /*机器人负防御增益 百分比*/
     uint16_t attack_buff;       /*机器人攻击增益 百分比*/
   };
@@ -516,7 +516,7 @@ class Referee {
     uint16_t bullet_17_remain; /*  17mm 弹丸允许发弹量 */
     uint16_t bullet_42_remain; /*  42mm 弹丸允许发弹量 */
     uint16_t coin_remain;      /* 剩余金币数量 */
-    uint16_t bullet_17_store; /* 堡垒增益点提供的储备 17mm 弹丸允许发弹量 */
+    uint16_t bullet_17_store;  /* 堡垒增益点提供的储备 17mm 弹丸允许发弹量 */
   };
 
   /**
@@ -546,7 +546,7 @@ class Referee {
     uint8_t opening_status;              /*当前飞镖发射站的状态*/
     uint8_t res;                         /*保留位*/
     uint16_t target_changable_countdown; /*切换目标时比赛剩余时间，单位秒*/
-    uint16_t operator_cmd_launch_time; /*最后一次确定发射时的剩余时间，单位s*/
+    uint16_t operator_cmd_launch_time;   /*最后一次确定发射时的剩余时间，单位s*/
   };
 
   /**
@@ -554,16 +554,16 @@ class Referee {
    *
    */
   struct [[gnu::packed]] RobotPosForSentry {
-    float hero_x; /*己方英雄机器人位置 x 轴坐标，单位：m*/
-    float hero_y; /*己方英雄机器人位置 y 轴坐标，单位：m*/
+    float hero_x;              /*己方英雄机器人位置 x 轴坐标，单位：m*/
+    float hero_y;              /*己方英雄机器人位置 y 轴坐标，单位：m*/
     float reserved_engineer_x; /*己方工程机器人位置 x 轴坐标，单位：m*/
     float reserved_engineer_y; /*己方工程机器人位置 y 轴坐标，单位：m*/
-    float standard_3_x; /*己方 3 号步兵机器人位置 x 轴坐标，单位：m*/
-    float standard_3_y; /*己方 3 号步兵机器人位置 y 轴坐标，单位：m*/
-    float standard_4_x; /*己方 4 号步兵机器人位置 x 轴坐标，单位：m*/
-    float standard_4_y; /*己方 4 号步兵机器人位置 y 轴坐标，单位：m*/
-    float res_1;        /*保留位*/
-    float res_2;        /*保留位*/
+    float standard_3_x;        /*己方 3 号步兵机器人位置 x 轴坐标，单位：m*/
+    float standard_3_y;        /*己方 3 号步兵机器人位置 y 轴坐标，单位：m*/
+    float standard_4_x;        /*己方 4 号步兵机器人位置 x 轴坐标，单位：m*/
+    float standard_4_y;        /*己方 4 号步兵机器人位置 y 轴坐标，单位：m*/
+    float res_1;               /*保留位*/
+    float res_2;               /*保留位*/
   };
 
   /**
@@ -594,9 +594,9 @@ class Referee {
    *
    */
   struct [[gnu::packed]] RadarInfo {
-    uint8_t qualification : 2; /*雷达是否拥有触发双倍易伤的机会*/
-    uint8_t enemy_status : 1;  /*对方是否正在被触发双倍易伤*/
-    uint8_t encript_level : 2; /*己方加密等级（即对方干扰波难度等级）*/
+    uint8_t qualification : 2;      /*雷达是否拥有触发双倍易伤的机会*/
+    uint8_t enemy_status : 1;       /*对方是否正在被触发双倍易伤*/
+    uint8_t encript_level : 2;      /*己方加密等级（即对方干扰波难度等级）*/
     uint8_t could_exchange_key : 1; /*当前是否可以修改密钥*/
     uint8_t res : 2;                /*保留位*/
     uint8_t fortify_info;
@@ -610,8 +610,8 @@ class Referee {
    *
    */
   struct [[gnu::packed]] RobotInteractionData {
-    CMDID data_cmd_id; /* 子内容ID,需为开放的子内容 ID */
-    uint16_t sender_id; /*发送者 ID,需与自身 ID 匹配，ID 编号详见附录*/
+    CMDID data_cmd_id;     /* 子内容ID,需为开放的子内容 ID */
+    uint16_t sender_id;    /*发送者 ID,需与自身 ID 匹配，ID 编号详见附录*/
     uint16_t receiver_id;  /*接收者 ID*/
     int8_t user_data[112]; /*内容数据段*/
   };
@@ -643,11 +643,11 @@ class Referee {
    *
    */
   struct [[gnu::packed]] KeyboardMouse {
-    int16_t mouse_x;     /*鼠标 x 轴移动速度，负值标识向左移动*/
-    int16_t mouse_y;     /*鼠标 y 轴移动速度，负值标识向下移动*/
-    int16_t mouse_wheel; /*鼠标滚轮移动速度，负值标识向后滚动*/
-    int8_t button_l; /*鼠标左键是否按下：0 为未按下；1 为按下*/
-    int8_t button_r; /*鼠标右键是否按下：0 为未按下，1 为按下*/
+    int16_t mouse_x;         /*鼠标 x 轴移动速度，负值标识向左移动*/
+    int16_t mouse_y;         /*鼠标 y 轴移动速度，负值标识向下移动*/
+    int16_t mouse_wheel;     /*鼠标滚轮移动速度，负值标识向后滚动*/
+    int8_t button_l;         /*鼠标左键是否按下：0 为未按下；1 为按下*/
+    int8_t button_r;         /*鼠标右键是否按下：0 为未按下，1 为按下*/
     uint16_t keyboard_value; /* 键盘按键信息 @enum KeyBoard */
     uint16_t res;            /*保留位*/
   };
@@ -694,7 +694,7 @@ class Referee {
    *       数据，该路径会在小地图上显示
    */
   struct [[gnu::packed]] SentryPosition {
-    uint8_t intention; /*移动到目标点或者到目标点攻击/防守*/
+    uint8_t intention;         /*移动到目标点或者到目标点攻击/防守*/
     uint16_t start_position_x; /*路径起点 x 轴坐标，单位：dm*/
     uint16_t start_position_y; /*路径起点 y 轴坐标，单位：dm*/
     int8_t delta_x[49];        /*路径点 x 轴增量数组，单位：dm*/
@@ -738,18 +738,18 @@ class Referee {
    *
    */
   struct [[gnu::packed]] RadarEnemyRobotPos {
-    uint16_t enemy_hero_x; /*对方英雄机器人 x 位置坐标，单位：cm*/
-    uint16_t enemy_hero_y; /*对方英雄机器人 y 位置坐标，单位：cm*/
+    uint16_t enemy_hero_x;        /*对方英雄机器人 x 位置坐标，单位：cm*/
+    uint16_t enemy_hero_y;        /*对方英雄机器人 y 位置坐标，单位：cm*/
     uint16_t reserved_engineer_x; /*对方工程机器人 x 位置坐标，单位：cm*/
     uint16_t reserved_engineer_y; /*对方工程机器人 y 位置坐标，单位：cm*/
-    uint16_t enemy_infantry_3_x; /*对方3 号步兵 x 位置坐标，单位：cm*/
-    uint16_t enemy_infantry_3_y; /*对方3 号步兵 y 位置坐标，单位：cm*/
-    uint16_t enemy_infantry_4_x; /*对方4 号步兵 x 位置坐标，单位：cm*/
-    uint16_t enemy_infantry_4_y; /*对方4 号步兵 y 位置坐标，单位：cm*/
-    uint16_t reserved_drone_x; /*对方空中机器人 x 位置坐标，单位：cm*/
-    uint16_t reserved_drone_y; /*对方空中机器人 y 位置坐标，单位：cm*/
-    uint16_t enemy_sentry_x; /*对方哨兵机器人 x 位置坐标，单位：cm*/
-    uint16_t enemy_sentry_y; /*对方哨兵机器人 y 位置坐标，单位：cm*/
+    uint16_t enemy_infantry_3_x;  /*对方3 号步兵 x 位置坐标，单位：cm*/
+    uint16_t enemy_infantry_3_y;  /*对方3 号步兵 y 位置坐标，单位：cm*/
+    uint16_t enemy_infantry_4_x;  /*对方4 号步兵 x 位置坐标，单位：cm*/
+    uint16_t enemy_infantry_4_y;  /*对方4 号步兵 y 位置坐标，单位：cm*/
+    uint16_t reserved_drone_x;    /*对方空中机器人 x 位置坐标，单位：cm*/
+    uint16_t reserved_drone_y;    /*对方空中机器人 y 位置坐标，单位：cm*/
+    uint16_t enemy_sentry_x;      /*对方哨兵机器人 x 位置坐标，单位：cm*/
+    uint16_t enemy_sentry_y;      /*对方哨兵机器人 y 位置坐标，单位：cm*/
   };
 
   /**
@@ -793,28 +793,28 @@ class Referee {
    *
    */
   struct [[gnu::packed]] RadarRobotBuff {
-    uint8_t enemy_hero_health; /*对方英雄机器人回血增益, 百分比*/
-    uint16_t enemy_hero_heat; /* 对方英雄射击热量冷却增益,直接值,单位/s */
+    uint8_t enemy_hero_health;     /*对方英雄机器人回血增益, 百分比*/
+    uint16_t enemy_hero_heat;      /* 对方英雄射击热量冷却增益,直接值,单位/s */
     uint8_t enemy_hero_protection; /*对方英雄机器人防御增益,百分比*/
     uint8_t enemy_hero_neg_protection; /*对方英雄机器人负防御增益,百分比*/
-    uint16_t enemy_hero_attact; /*对方英雄机器人攻击增益,百分比*/
+    uint16_t enemy_hero_attact;        /*对方英雄机器人攻击增益,百分比*/
 
     uint8_t reserved_engineer[7];
 
     uint8_t enemy_infantry_3_health; /*对方3号步兵回血增益, 百分比*/
-    uint16_t enemy_infantry_3_heat; /* 对方3号射击热量冷却增益,直接值,单位/s */
-    uint8_t enemy_infantry_3_protection; /*对方3号步兵防御增益,百分比*/
+    uint16_t enemy_infantry_3_heat;  /* 对方3号射击热量冷却增益,直接值,单位/s */
+    uint8_t enemy_infantry_3_protection;     /*对方3号步兵防御增益,百分比*/
     uint8_t enemy_infantry_3_neg_protection; /*对方3号步兵负防御增益,百分比*/
-    uint16_t enemy_infantry_3_attact; /*对方3号步兵攻击增益,百分比*/
+    uint16_t enemy_infantry_3_attact;        /*对方3号步兵攻击增益,百分比*/
 
     uint8_t enemy_infantry_4_health; /*对方4号步兵回血增益, 百分比*/
-    uint16_t enemy_infantry_4_heat; /* 对方4号射击热量冷却增益,直接值,单位/s */
-    uint8_t enemy_infantry_4_protection; /*对方4号步兵防御增益,百分比*/
+    uint16_t enemy_infantry_4_heat;  /* 对方4号射击热量冷却增益,直接值,单位/s */
+    uint8_t enemy_infantry_4_protection;     /*对方4号步兵防御增益,百分比*/
     uint8_t enemy_infantry_4_neg_protection; /*对方4号步兵负防御增益,百分比*/
-    uint16_t enemy_infantry_4_attact; /*对方4号步兵攻击增益,百分比*/
+    uint16_t enemy_infantry_4_attact;        /*对方4号步兵攻击增益,百分比*/
 
     uint8_t enemy_sentry_health; /*对方哨兵回血增益, 百分比*/
-    uint16_t enemy_sentry_heat; /* 对方哨兵射击热量冷却增益,直接值,单位/s */
+    uint16_t enemy_sentry_heat;  /* 对方哨兵射击热量冷却增益,直接值,单位/s */
     uint8_t enemy_sentry_protection;     /*对方哨兵防御增益,百分比*/
     uint8_t enemy_sentry_neg_protection; /*对方哨兵负防御增益,百分比*/
     uint16_t enemy_sentry_attact;        /*对方哨兵攻击增益,百分比*/
@@ -842,14 +842,14 @@ class Referee {
    *
    */
   struct [[gnu::packed]] SentryDecisionData {
-    uint32_t confirm_resurrection : 1; /* 哨兵机器人是否确认复活 */
-    uint32_t buy_resurrection : 1; /* 哨兵机器人是否确认兑换立即复活 */
-    uint32_t buy_bullet_num : 11; /* 哨兵将要兑换的发弹量值 */
+    uint32_t confirm_resurrection : 1;    /* 哨兵机器人是否确认复活 */
+    uint32_t buy_resurrection : 1;        /* 哨兵机器人是否确认兑换立即复活 */
+    uint32_t buy_bullet_num : 11;         /* 哨兵将要兑换的发弹量值 */
     uint32_t remote_buy_bullet_times : 4; /* 哨兵远程兑换发弹量的请求次数 */
-    uint32_t romote_buy_hp_times : 4; /* 哨兵远程兑换血量的请求次数 */
+    uint32_t romote_buy_hp_times : 4;     /* 哨兵远程兑换血量的请求次数 */
     uint32_t current_state : 3; /* 哨兵修改当前姿态指令,1进攻 2防御 3移动 */
-    uint32_t comfirm_mech : 1; /*哨兵机器人是否确认使能量机关进入正在激活状态*/
-    uint32_t res : 7; /* 保留位 */
+    uint32_t comfirm_mech : 1;  /*哨兵机器人是否确认使能量机关进入正在激活状态*/
+    uint32_t res : 7;           /* 保留位 */
   };
   static_assert(sizeof(SentryDecisionData) == 4U);
 
@@ -858,7 +858,7 @@ class Referee {
    *
    */
   struct [[gnu::packed]] RadarDecisionData {
-    uint8_t radar_cmd; /* 雷达是否确认触发双倍易伤（单调+1） */
+    uint8_t radar_cmd;    /* 雷达是否确认触发双倍易伤（单调+1） */
     uint8_t password_cmd; /* byte1：1改密钥；2提交破解密钥验证 */
     uint8_t password_1;
     uint8_t password_2;
@@ -961,8 +961,8 @@ class Referee {
    *
    */
   struct [[gnu::packed]] ChassisPack {
-    RobotStatus rs;        /* 等级和功率上限 */
-    uint16_t power_buffer; /* 底盘缓冲能量，单位 J */
+    RobotStatus rs;                              /* 等级和功率上限 */
+    uint16_t power_buffer;                       /* 底盘缓冲能量，单位 J */
     uint32_t robot_status_received_time_ms = 0U; /* 0x0201 接收时间 */
     bool robot_status_received = false;          /* 已收到有效 0x0201 */
     uint32_t power_heat_received_time_ms = 0U;   /* 0x0202 接收时间 */
@@ -2485,8 +2485,8 @@ class Referee {
   std::atomic<uint32_t> tx_admission_errors_{0};
   Data data_{}; /* 数据包本体 */
 
-  ChassisPack cp_;  /* 发给底盘的数据包缓冲 */
-  LauncherPack lp_; /* 发给发射的数据包缓冲 */
+  ChassisPack cp_;                               /* 发给底盘的数据包缓冲 */
+  LauncherPack lp_;                              /* 发给发射的数据包缓冲 */
   RobotGameRefereePack robot_game_referee_pack_; /* 裁判系统摘要包缓冲 */
   RadarPack radar_pack_;
 
@@ -2500,7 +2500,7 @@ class Referee {
   uint32_t sentry_pos_received_time_ms_ = 0U;
   uint32_t robot_hp_received_time_ms_ = 0U;
   LibXR::MillisecondTimestamp
-      video_link_remote_last_time_{}; /* 图传键鼠最近一次写入 CMD 的时间 */
+      video_link_remote_last_time_{};     /* 图传键鼠最近一次写入 CMD 的时间 */
   bool video_link_remote_online_ = false; /* 图传键鼠在线锁存，超时后清零 */
   CMD::Data video_link_pending_{};
   bool video_link_dirty_ = false;
